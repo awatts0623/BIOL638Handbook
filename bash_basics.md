@@ -1,6 +1,6 @@
 ## Bash Basics for Bioinformatics
 
-Bash (short for **B**ourne **A**gain **S**hell) is a scripting language we learned throughout the beginning months of BIOL368.
+Bash (short for **B**ourne **A**gain **S**hell) is a scripting language we learned throughout the beginning months of BIOL638.
 The language is used within the command-line interface in Linux-based systems. 
 During our class we used bash scripting and commands to navigate between directories and make them, create files, and organize/execute our pojects.
 

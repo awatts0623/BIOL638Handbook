@@ -14,6 +14,18 @@ sequence = "ATGC"
 print(sequence)
 ```
 
+Strings are useful for handling DNA/RNA sequences.
+
+```python
+seq = "atgcgtaacg"
+
+seq = seq.upper()            # make uppercase
+print(len(seq))              # sequence length
+print(seq.count("G"))        # count a base
+print(seq[0:3])              # first codon (slicing)
+print(seq[::-1])             # reverse the sequence
+```
+
 ## User Input
 
 The input() function allows users to enter information.
@@ -121,3 +133,5 @@ print("Minimum:", min(numbers))
 - Import modules at the beginning of scripts.
 - Check user input before performing calculations.
 - Test scripts with different inputs.
+- Read error messages from the bottom up, the last line usually says what went wrong.
+

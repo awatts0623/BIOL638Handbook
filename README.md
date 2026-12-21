@@ -135,3 +135,16 @@ print("Minimum:", min(numbers))
 - Test scripts with different inputs.
 - Read error messages from the bottom up, the last line usually says what went wrong.
 
+## Calculating GC Content
+
+GC content is the percentage of guanine and cytosine in a DNA sequence.
+
+```python
+sequence = "ATGCGTACG"
+gc = sequence.count("G") + sequence.count("C")
+gc_content = (gc / len(sequence)) * 100
+
+print(gc_content)
+```
+
+The count() function counts each base and len() gives the total length of the sequence. Make sure the sequence is uppercase and not empty before calculating.

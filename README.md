@@ -135,3 +135,15 @@ print("Minimum:", min(numbers))
 - Test scripts with different inputs.
 - Read error messages from the bottom up, the last line usually says what went wrong.
 
+## Converting DNA to RNA
+
+The replace() method can be used to convert a DNA coding strand into an RNA sequence by replacing thymine with uracil.
+
+```python
+dna = "ATGCGT"
+rna = dna.replace("T", "U")
+
+print(rna)
+```
+
+The output is AUGCGU. Make sure the DNA sequence is uppercase before using replace().

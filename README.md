@@ -135,3 +135,16 @@ print("Minimum:", min(numbers))
 - Test scripts with different inputs.
 - Read error messages from the bottom up, the last line usually says what went wrong.
 
+## Finding the Reverse Complement
+
+The reverse complement of a DNA sequence can be found using the translate() function and string slicing.
+
+```python
+sequence = "ATGCGT"
+complement = sequence.translate(str.maketrans("ATGC", "TACG"))
+reverse_complement = complement[::-1]
+
+print(reverse_complement)
+```
+
+The output is ACGCAT. This works by replacing each nucleotide with its complementary base and then reversing the sequence.

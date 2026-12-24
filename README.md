@@ -148,3 +148,17 @@ print(reverse_complement)
 ```
 
 The output is ACGCAT. This works by replacing each nucleotide with its complementary base and then reversing the sequence.
+
+## Calculating GC Content
+
+GC content is the percentage of guanine and cytosine in a DNA sequence.
+
+```python
+sequence = "ATGCGTACG"
+gc = sequence.count("G") + sequence.count("C")
+gc_content = (gc / len(sequence)) * 100
+
+print(gc_content)
+```
+
+The count() function counts each base and len() gives the total length of the sequence. Make sure the sequence is uppercase and not empty before calculating.
